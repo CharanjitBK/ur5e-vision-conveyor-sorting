@@ -158,8 +158,3 @@ Code and paper: MIT (see `LICENSE`). The detector is built with
 [Ultralytics YOLO](https://github.com/ultralytics/ultralytics), which is licensed under AGPL-3.0. Trained
 weights derived from it are covered by that licence. The UR5e model comes from MuJoCo Menagerie and the UR
 ROS 2 packages (see the first repository).
-
-## Citation
-
-C. Bangalore Kumar, "Vision-Guided Conveyor Sorting with a UR5e in MuJoCo and Gazebo: A Simulator-to-Simulator
-Transfer Study," unpublished project report, Technische Hochschule Deggendorf, 2026.
