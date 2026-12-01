@@ -6,10 +6,7 @@ geometry, camera, belt speed, seeds and motion plan, runs in **MuJoCo 3** and in
 Gazebo without retraining (simulator-to-simulator transfer).
 
 This is the second project of a series. It builds on the workcell, UR5e model and controllers of
-[ur5e-mujoco-vs-gazebo](https://github.com/CharanjitBK/ur5e-mujoco-vs-gazebo) (first paper: pick-and-place,
-peg-in-hole and tapping). Only the new files are in this repository. See [Setup](#setup).
-
-The write-up is in `paper/paper_cv.tex`. It was written for documentation and has not been submitted anywhere.
+[ur5e-mujoco-vs-gazebo](https://github.com/CharanjitBK/ur5e-mujoco-vs-gazebo)
 
 ## Result
 
