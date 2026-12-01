@@ -1,0 +1,134 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <world name="ur5e_experiment">
+    <plugin name="gazebo_ros_state" filename="libgazebo_ros_state.so">
+      <ros><namespace>/gazebo</namespace></ros>
+      <update_rate>100</update_rate>
+    </plugin>
+
+    <include><uri>model://sun</uri></include>
+    <scene><ambient>0.45 0.45 0.45 1</ambient><background>0.35 0.38 0.46 1</background><shadows>false</shadows></scene>
+    <include><uri>model://ground_plane</uri></include>
+    <physics type="ode">
+      <max_step_size>0.002</max_step_size>
+      <real_time_update_rate>500</real_time_update_rate>
+    <ode><solver><type>quick</type><iters>150</iters></solver></ode></physics>
+
+    
+
+    
+
+    
+  
+    <model name="workcell">
+      <static>true</static>
+      <link name="link">
+        <collision name="table_c"><pose>0.55 0.05 0.2 0 0 0</pose><geometry><box><size>0.5 0.9 0.4</size></box></geometry><surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction><contact><ode><kp>1e6</kp><kd>1</kd><min_depth>0.001</min_depth></ode></contact></surface></collision><visual name="table_v"><pose>0.55 0.05 0.2 0 0 0</pose><geometry><box><size>0.5 0.9 0.4</size></box></geometry><material><ambient>0.75 0.72 0.68 1</ambient><diffuse>0.75 0.72 0.68 1</diffuse><specular>0 0 0 1</specular></material></visual>
+        <collision name="belt_c"><pose>0.5 -0.2 0.40499999999999997 0 0 0</pose><geometry><box><size>0.14 0.4 0.01</size></box></geometry><surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction><contact><ode><kp>1e6</kp><kd>1</kd><min_depth>0.001</min_depth></ode></contact></surface></collision><visual name="belt_v"><pose>0.5 -0.2 0.40499999999999997 0 0 0</pose><geometry><box><size>0.14 0.4 0.01</size></box></geometry><material><ambient>0.18 0.18 0.2 1</ambient><diffuse>0.18 0.18 0.2 1</diffuse><specular>0 0 0 1</specular></material></visual>
+        <collision name="bin0_floor_c"><pose>0.395 0.19 0.403 0 0 0</pose><geometry><box><size>0.118 0.128 0.006</size></box></geometry><surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction><contact><ode><kp>1e6</kp><kd>1</kd><min_depth>0.001</min_depth></ode></contact></surface></collision><visual name="bin0_floor_v"><pose>0.395 0.19 0.403 0 0 0</pose><geometry><box><size>0.118 0.128 0.006</size></box></geometry><material><ambient>0.8 0.62 0.62 1</ambient><diffuse>0.8 0.62 0.62 1</diffuse><specular>0 0 0 1</specular></material></visual>
+        <collision name="bin0_w1_c"><pose>0.454 0.19 0.41600000000000004 0 0 0</pose><geometry><box><size>0.008 0.128 0.02</size></box></geometry><surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction><contact><ode><kp>1e6</kp><kd>1</kd><min_depth>0.001</min_depth></ode></contact></surface></collision><visual name="bin0_w1_v"><pose>0.454 0.19 0.41600000000000004 0 0 0</pose><geometry><box><size>0.008 0.128 0.02</size></box></geometry><material><ambient>0.8 0.62 0.62 1</ambient><diffuse>0.8 0.62 0.62 1</diffuse><specular>0 0 0 1</specular></material></visual>
+        <collision name="bin0_w2_c"><pose>0.336 0.19 0.41600000000000004 0 0 0</pose><geometry><box><size>0.008 0.128 0.02</size></box></geometry><surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction><contact><ode><kp>1e6</kp><kd>1</kd><min_depth>0.001</min_depth></ode></contact></surface></collision><visual name="bin0_w2_v"><pose>0.336 0.19 0.41600000000000004 0 0 0</pose><geometry><box><size>0.008 0.128 0.02</size></box></geometry><material><ambient>0.8 0.62 0.62 1</ambient><diffuse>0.8 0.62 0.62 1</diffuse><specular>0 0 0 1</specular></material></visual>
+        <collision name="bin0_w3_c"><pose>0.395 0.254 0.41600000000000004 0 0 0</pose><geometry><box><size>0.11 0.008 0.02</size></box></geometry><surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction><contact><ode><kp>1e6</kp><kd>1</kd><min_depth>0.001</min_depth></ode></contact></surface></collision><visual name="bin0_w3_v"><pose>0.395 0.254 0.41600000000000004 0 0 0</pose><geometry><box><size>0.11 0.008 0.02</size></box></geometry><material><ambient>0.8 0.62 0.62 1</ambient><diffuse>0.8 0.62 0.62 1</diffuse><specular>0 0 0 1</specular></material></visual>
+        <collision name="bin0_w4_c"><pose>0.395 0.126 0.41600000000000004 0 0 0</pose><geometry><box><size>0.11 0.008 0.02</size></box></geometry><surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction><contact><ode><kp>1e6</kp><kd>1</kd><min_depth>0.001</min_depth></ode></contact></surface></collision><visual name="bin0_w4_v"><pose>0.395 0.126 0.41600000000000004 0 0 0</pose><geometry><box><size>0.11 0.008 0.02</size></box></geometry><material><ambient>0.8 0.62 0.62 1</ambient><diffuse>0.8 0.62 0.62 1</diffuse><specular>0 0 0 1</specular></material></visual>
+        <collision name="bin1_floor_c"><pose>0.52 0.19 0.403 0 0 0</pose><geometry><box><size>0.118 0.128 0.006</size></box></geometry><surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction><contact><ode><kp>1e6</kp><kd>1</kd><min_depth>0.001</min_depth></ode></contact></surface></collision><visual name="bin1_floor_v"><pose>0.52 0.19 0.403 0 0 0</pose><geometry><box><size>0.118 0.128 0.006</size></box></geometry><material><ambient>0.62 0.78 0.64 1</ambient><diffuse>0.62 0.78 0.64 1</diffuse><specular>0 0 0 1</specular></material></visual>
+        <collision name="bin1_w1_c"><pose>0.5790000000000001 0.19 0.41600000000000004 0 0 0</pose><geometry><box><size>0.008 0.128 0.02</size></box></geometry><surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction><contact><ode><kp>1e6</kp><kd>1</kd><min_depth>0.001</min_depth></ode></contact></surface></collision><visual name="bin1_w1_v"><pose>0.5790000000000001 0.19 0.41600000000000004 0 0 0</pose><geometry><box><size>0.008 0.128 0.02</size></box></geometry><material><ambient>0.62 0.78 0.64 1</ambient><diffuse>0.62 0.78 0.64 1</diffuse><specular>0 0 0 1</specular></material></visual>
+        <collision name="bin1_w2_c"><pose>0.461 0.19 0.41600000000000004 0 0 0</pose><geometry><box><size>0.008 0.128 0.02</size></box></geometry><surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction><contact><ode><kp>1e6</kp><kd>1</kd><min_depth>0.001</min_depth></ode></contact></surface></collision><visual name="bin1_w2_v"><pose>0.461 0.19 0.41600000000000004 0 0 0</pose><geometry><box><size>0.008 0.128 0.02</size></box></geometry><material><ambient>0.62 0.78 0.64 1</ambient><diffuse>0.62 0.78 0.64 1</diffuse><specular>0 0 0 1</specular></material></visual>
+        <collision name="bin1_w3_c"><pose>0.52 0.254 0.41600000000000004 0 0 0</pose><geometry><box><size>0.11 0.008 0.02</size></box></geometry><surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction><contact><ode><kp>1e6</kp><kd>1</kd><min_depth>0.001</min_depth></ode></contact></surface></collision><visual name="bin1_w3_v"><pose>0.52 0.254 0.41600000000000004 0 0 0</pose><geometry><box><size>0.11 0.008 0.02</size></box></geometry><material><ambient>0.62 0.78 0.64 1</ambient><diffuse>0.62 0.78 0.64 1</diffuse><specular>0 0 0 1</specular></material></visual>
+        <collision name="bin1_w4_c"><pose>0.52 0.126 0.41600000000000004 0 0 0</pose><geometry><box><size>0.11 0.008 0.02</size></box></geometry><surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction><contact><ode><kp>1e6</kp><kd>1</kd><min_depth>0.001</min_depth></ode></contact></surface></collision><visual name="bin1_w4_v"><pose>0.52 0.126 0.41600000000000004 0 0 0</pose><geometry><box><size>0.11 0.008 0.02</size></box></geometry><material><ambient>0.62 0.78 0.64 1</ambient><diffuse>0.62 0.78 0.64 1</diffuse><specular>0 0 0 1</specular></material></visual>
+        <collision name="bin2_floor_c"><pose>0.395 0.34 0.403 0 0 0</pose><geometry><box><size>0.118 0.128 0.006</size></box></geometry><surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction><contact><ode><kp>1e6</kp><kd>1</kd><min_depth>0.001</min_depth></ode></contact></surface></collision><visual name="bin2_floor_v"><pose>0.395 0.34 0.403 0 0 0</pose><geometry><box><size>0.118 0.128 0.006</size></box></geometry><material><ambient>0.62 0.66 0.85 1</ambient><diffuse>0.62 0.66 0.85 1</diffuse><specular>0 0 0 1</specular></material></visual>
+        <collision name="bin2_w1_c"><pose>0.454 0.34 0.41600000000000004 0 0 0</pose><geometry><box><size>0.008 0.128 0.02</size></box></geometry><surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction><contact><ode><kp>1e6</kp><kd>1</kd><min_depth>0.001</min_depth></ode></contact></surface></collision><visual name="bin2_w1_v"><pose>0.454 0.34 0.41600000000000004 0 0 0</pose><geometry><box><size>0.008 0.128 0.02</size></box></geometry><material><ambient>0.62 0.66 0.85 1</ambient><diffuse>0.62 0.66 0.85 1</diffuse><specular>0 0 0 1</specular></material></visual>
+        <collision name="bin2_w2_c"><pose>0.336 0.34 0.41600000000000004 0 0 0</pose><geometry><box><size>0.008 0.128 0.02</size></box></geometry><surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction><contact><ode><kp>1e6</kp><kd>1</kd><min_depth>0.001</min_depth></ode></contact></surface></collision><visual name="bin2_w2_v"><pose>0.336 0.34 0.41600000000000004 0 0 0</pose><geometry><box><size>0.008 0.128 0.02</size></box></geometry><material><ambient>0.62 0.66 0.85 1</ambient><diffuse>0.62 0.66 0.85 1</diffuse><specular>0 0 0 1</specular></material></visual>
+        <collision name="bin2_w3_c"><pose>0.395 0.404 0.41600000000000004 0 0 0</pose><geometry><box><size>0.11 0.008 0.02</size></box></geometry><surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction><contact><ode><kp>1e6</kp><kd>1</kd><min_depth>0.001</min_depth></ode></contact></surface></collision><visual name="bin2_w3_v"><pose>0.395 0.404 0.41600000000000004 0 0 0</pose><geometry><box><size>0.11 0.008 0.02</size></box></geometry><material><ambient>0.62 0.66 0.85 1</ambient><diffuse>0.62 0.66 0.85 1</diffuse><specular>0 0 0 1</specular></material></visual>
+        <collision name="bin2_w4_c"><pose>0.395 0.276 0.41600000000000004 0 0 0</pose><geometry><box><size>0.11 0.008 0.02</size></box></geometry><surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction><contact><ode><kp>1e6</kp><kd>1</kd><min_depth>0.001</min_depth></ode></contact></surface></collision><visual name="bin2_w4_v"><pose>0.395 0.276 0.41600000000000004 0 0 0</pose><geometry><box><size>0.11 0.008 0.02</size></box></geometry><material><ambient>0.62 0.66 0.85 1</ambient><diffuse>0.62 0.66 0.85 1</diffuse><specular>0 0 0 1</specular></material></visual>
+        <collision name="bin3_floor_c"><pose>0.52 0.34 0.403 0 0 0</pose><geometry><box><size>0.118 0.128 0.006</size></box></geometry><surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction><contact><ode><kp>1e6</kp><kd>1</kd><min_depth>0.001</min_depth></ode></contact></surface></collision><visual name="bin3_floor_v"><pose>0.52 0.34 0.403 0 0 0</pose><geometry><box><size>0.118 0.128 0.006</size></box></geometry><material><ambient>0.85 0.82 0.6 1</ambient><diffuse>0.85 0.82 0.6 1</diffuse><specular>0 0 0 1</specular></material></visual>
+        <collision name="bin3_w1_c"><pose>0.5790000000000001 0.34 0.41600000000000004 0 0 0</pose><geometry><box><size>0.008 0.128 0.02</size></box></geometry><surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction><contact><ode><kp>1e6</kp><kd>1</kd><min_depth>0.001</min_depth></ode></contact></surface></collision><visual name="bin3_w1_v"><pose>0.5790000000000001 0.34 0.41600000000000004 0 0 0</pose><geometry><box><size>0.008 0.128 0.02</size></box></geometry><material><ambient>0.85 0.82 0.6 1</ambient><diffuse>0.85 0.82 0.6 1</diffuse><specular>0 0 0 1</specular></material></visual>
+        <collision name="bin3_w2_c"><pose>0.461 0.34 0.41600000000000004 0 0 0</pose><geometry><box><size>0.008 0.128 0.02</size></box></geometry><surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction><contact><ode><kp>1e6</kp><kd>1</kd><min_depth>0.001</min_depth></ode></contact></surface></collision><visual name="bin3_w2_v"><pose>0.461 0.34 0.41600000000000004 0 0 0</pose><geometry><box><size>0.008 0.128 0.02</size></box></geometry><material><ambient>0.85 0.82 0.6 1</ambient><diffuse>0.85 0.82 0.6 1</diffuse><specular>0 0 0 1</specular></material></visual>
+        <collision name="bin3_w3_c"><pose>0.52 0.404 0.41600000000000004 0 0 0</pose><geometry><box><size>0.11 0.008 0.02</size></box></geometry><surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction><contact><ode><kp>1e6</kp><kd>1</kd><min_depth>0.001</min_depth></ode></contact></surface></collision><visual name="bin3_w3_v"><pose>0.52 0.404 0.41600000000000004 0 0 0</pose><geometry><box><size>0.11 0.008 0.02</size></box></geometry><material><ambient>0.85 0.82 0.6 1</ambient><diffuse>0.85 0.82 0.6 1</diffuse><specular>0 0 0 1</specular></material></visual>
+        <collision name="bin3_w4_c"><pose>0.52 0.276 0.41600000000000004 0 0 0</pose><geometry><box><size>0.11 0.008 0.02</size></box></geometry><surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction><contact><ode><kp>1e6</kp><kd>1</kd><min_depth>0.001</min_depth></ode></contact></surface></collision><visual name="bin3_w4_v"><pose>0.52 0.276 0.41600000000000004 0 0 0</pose><geometry><box><size>0.11 0.008 0.02</size></box></geometry><material><ambient>0.85 0.82 0.6 1</ambient><diffuse>0.85 0.82 0.6 1</diffuse><specular>0 0 0 1</specular></material></visual>
+      </link>
+    </model>
+    <model name="red_cube_0">
+      <pose>1.5 -0.600 0.02 0 0 0</pose>
+      <link name="link">
+        <inertial><mass>0.1</mass><inertia><ixx>2.667e-05</ixx><iyy>2.667e-05</iyy><izz>2.667e-05</izz><ixy>0</ixy><ixz>0</ixz><iyz>0</iyz></inertia></inertial>
+        <collision name="c"><geometry><box><size>0.04 0.04 0.04</size></box></geometry><surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction><contact><ode><kp>1e6</kp><kd>1</kd><min_depth>0.001</min_depth></ode></contact></surface></collision>
+        <visual name="v"><geometry><box><size>0.04 0.04 0.04</size></box></geometry><material><ambient>0.85 0.1 0.1 1</ambient><diffuse>0.85 0.1 0.1 1</diffuse><specular>0 0 0 1</specular></material></visual>
+      </link>
+    </model>
+    <model name="red_cube_1">
+      <pose>1.5 -0.440 0.02 0 0 0</pose>
+      <link name="link">
+        <inertial><mass>0.1</mass><inertia><ixx>2.667e-05</ixx><iyy>2.667e-05</iyy><izz>2.667e-05</izz><ixy>0</ixy><ixz>0</ixz><iyz>0</iyz></inertia></inertial>
+        <collision name="c"><geometry><box><size>0.04 0.04 0.04</size></box></geometry><surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction><contact><ode><kp>1e6</kp><kd>1</kd><min_depth>0.001</min_depth></ode></contact></surface></collision>
+        <visual name="v"><geometry><box><size>0.04 0.04 0.04</size></box></geometry><material><ambient>0.85 0.1 0.1 1</ambient><diffuse>0.85 0.1 0.1 1</diffuse><specular>0 0 0 1</specular></material></visual>
+      </link>
+    </model>
+    <model name="green_cyl_0">
+      <pose>1.5 -0.280 0.03 0 0 0</pose>
+      <link name="link">
+        <inertial><mass>0.1</mass><inertia><ixx>4.000e-05</ixx><iyy>4.000e-05</iyy><izz>2.000e-05</izz><ixy>0</ixy><ixz>0</ixz><iyz>0</iyz></inertia></inertial>
+        <collision name="c"><geometry><cylinder><radius>0.02</radius><length>0.06</length></cylinder></geometry><surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction><contact><ode><kp>1e6</kp><kd>1</kd><min_depth>0.001</min_depth></ode></contact></surface></collision>
+        <visual name="v"><geometry><cylinder><radius>0.02</radius><length>0.06</length></cylinder></geometry><material><ambient>0.1 0.7 0.15 1</ambient><diffuse>0.1 0.7 0.15 1</diffuse><specular>0 0 0 1</specular></material></visual>
+      </link>
+    </model>
+    <model name="green_cyl_1">
+      <pose>1.5 -0.120 0.03 0 0 0</pose>
+      <link name="link">
+        <inertial><mass>0.1</mass><inertia><ixx>4.000e-05</ixx><iyy>4.000e-05</iyy><izz>2.000e-05</izz><ixy>0</ixy><ixz>0</ixz><iyz>0</iyz></inertia></inertial>
+        <collision name="c"><geometry><cylinder><radius>0.02</radius><length>0.06</length></cylinder></geometry><surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction><contact><ode><kp>1e6</kp><kd>1</kd><min_depth>0.001</min_depth></ode></contact></surface></collision>
+        <visual name="v"><geometry><cylinder><radius>0.02</radius><length>0.06</length></cylinder></geometry><material><ambient>0.1 0.7 0.15 1</ambient><diffuse>0.1 0.7 0.15 1</diffuse><specular>0 0 0 1</specular></material></visual>
+      </link>
+    </model>
+    <model name="blue_box_0">
+      <pose>1.5 0.040 0.02 0 0 0</pose>
+      <link name="link">
+        <inertial><mass>0.1</mass><inertia><ixx>2.083e-05</ixx><iyy>4.333e-05</iyy><izz>3.750e-05</izz><ixy>0</ixy><ixz>0</ixz><iyz>0</iyz></inertia></inertial>
+        <collision name="c"><geometry><box><size>0.06 0.03 0.04</size></box></geometry><surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction><contact><ode><kp>1e6</kp><kd>1</kd><min_depth>0.001</min_depth></ode></contact></surface></collision>
+        <visual name="v"><geometry><box><size>0.06 0.03 0.04</size></box></geometry><material><ambient>0.1 0.25 0.9 1</ambient><diffuse>0.1 0.25 0.9 1</diffuse><specular>0 0 0 1</specular></material></visual>
+      </link>
+    </model>
+    <model name="blue_box_1">
+      <pose>1.5 0.200 0.02 0 0 0</pose>
+      <link name="link">
+        <inertial><mass>0.1</mass><inertia><ixx>2.083e-05</ixx><iyy>4.333e-05</iyy><izz>3.750e-05</izz><ixy>0</ixy><ixz>0</ixz><iyz>0</iyz></inertia></inertial>
+        <collision name="c"><geometry><box><size>0.06 0.03 0.04</size></box></geometry><surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction><contact><ode><kp>1e6</kp><kd>1</kd><min_depth>0.001</min_depth></ode></contact></surface></collision>
+        <visual name="v"><geometry><box><size>0.06 0.03 0.04</size></box></geometry><material><ambient>0.1 0.25 0.9 1</ambient><diffuse>0.1 0.25 0.9 1</diffuse><specular>0 0 0 1</specular></material></visual>
+      </link>
+    </model>
+    <model name="yellow_cube_0">
+      <pose>1.5 0.360 0.018 0 0 0</pose>
+      <link name="link">
+        <inertial><mass>0.1</mass><inertia><ixx>2.160e-05</ixx><iyy>2.160e-05</iyy><izz>2.160e-05</izz><ixy>0</ixy><ixz>0</ixz><iyz>0</iyz></inertia></inertial>
+        <collision name="c"><geometry><box><size>0.036 0.036 0.036</size></box></geometry><surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction><contact><ode><kp>1e6</kp><kd>1</kd><min_depth>0.001</min_depth></ode></contact></surface></collision>
+        <visual name="v"><geometry><box><size>0.036 0.036 0.036</size></box></geometry><material><ambient>0.95 0.85 0.1 1</ambient><diffuse>0.95 0.85 0.1 1</diffuse><specular>0 0 0 1</specular></material></visual>
+      </link>
+    </model>
+    <model name="yellow_cube_1">
+      <pose>1.5 0.520 0.018 0 0 0</pose>
+      <link name="link">
+        <inertial><mass>0.1</mass><inertia><ixx>2.160e-05</ixx><iyy>2.160e-05</iyy><izz>2.160e-05</izz><ixy>0</ixy><ixz>0</ixz><iyz>0</iyz></inertia></inertial>
+        <collision name="c"><geometry><box><size>0.036 0.036 0.036</size></box></geometry><surface><friction><ode><mu>0.5</mu><mu2>0.5</mu2></ode></friction><contact><ode><kp>1e6</kp><kd>1</kd><min_depth>0.001</min_depth></ode></contact></surface></collision>
+        <visual name="v"><geometry><box><size>0.036 0.036 0.036</size></box></geometry><material><ambient>0.95 0.85 0.1 1</ambient><diffuse>0.95 0.85 0.1 1</diffuse><specular>0 0 0 1</specular></material></visual>
+      </link>
+    </model>
+    <model name="top_cam">
+      <static>true</static>
+      <pose>0.50 -0.17 1.00 0 1.570796 1.570796</pose>
+      <link name="link">
+        <sensor name="top_cam" type="camera">
+          <always_on>true</always_on><visualize>false</visualize><update_rate>10</update_rate>
+          <camera>
+            <horizontal_fov>1.112508</horizontal_fov>
+            <image><width>640</width><height>480</height><format>R8G8B8</format></image>
+            <clip><near>0.05</near><far>5</far></clip>
+          </camera>
+          <plugin name="top_cam_plugin" filename="libgazebo_ros_camera.so">
+            <ros><namespace>/top_cam</namespace></ros>
+            <camera_name>top_cam</camera_name>
+            <frame_name>top_cam_link</frame_name>
+          </plugin>
+        </sensor>
+      </link>
+    </model>
+  </world>
+</sdf>
