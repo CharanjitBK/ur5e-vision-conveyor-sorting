@@ -24,13 +24,6 @@ The write-up is in `paper/paper_cv.tex`. It was written for documentation and ha
 | Yaw error, mean / p95 / max (deg) | 1.0 / 2.3 / 6.7 | 1.4 / 2.8 / 23.2 |
 | Inference time, mean / p95 (ms) | 35 / 42 | 55 / 81 |
 
-The task does not separate the simulators by success rate. What did differ is described in the paper:
-a 30 mm box side equals the minimum finger gap, so the grasp that worked in MuJoCo (soft contacts) failed in
-Gazebo (stiff contacts) and the box is now gripped across its 60 mm side in both. The camera and the belt also
-had to be modelled differently in each simulator (depth sensor, kinematic belt).
-
-![overhead camera, MuJoCo](docs/mujoco_check_top.png)
-
 ## Simulation videos
 
 Recordings of one YOLO run (8 objects) in MuJoCo and in Gazebo are on Google Drive:
